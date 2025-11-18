@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BloxyVerse — Chapters Hub</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo" style="display:flex;align-items:center;gap:12px">
+        <div class="logo" aria-hidden="true">B</div>
+        <div class="brand"><h1>BloxyVerse</h1><p>Season 2 — Official Hub</p></div>
+      </div>
+      <nav class="nav">
+        <a class="btn" href="chapters/chapter1.html">Start Reading</a>
+        <a class="btn" href="characters.html">Characters</a>
+        <a class="btn" href="staging/preview.html">Staging</a>
+      </nav>
+    </header>
+
+    <section class="hero card">
+      <h2>Chapters Hub</h2>
+      <p class="meta">Select a chapter to open it as a separate page. Templates included for easy expansion and GitHub Pages deployment.</p>
+    </section>
+
+    <section>
+      <div class="kv" style="margin-bottom:12px">
+        <input class="search" placeholder="Search chapters (title or number)"/>
+        <div class="audio-toggle">
+          <button id="audio-toggle" class="btn">Play Music</button>
+          <audio id="bg-audio" src="assets/audio/ambient.wav" loop></audio>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Chapter 1 — Rise of Bloxy</h3>
+          <p class="small">Introductory mission. 1,800+ words template included.</p>
+          <p class="meta">Status: <strong>Unlocked</strong></p>
+          <a class="btn" href="chapters/chapter1.html">Read Chapter 1</a>
+        </div>
+        <div class="card">
+          <h3>Chapter 2 — Acrotixx: The God Hacker</h3>
+          <p class="small">Deep-dive into Acrotixx's origin.</p>
+          <p class="meta">Status: <strong>Unlocked</strong></p>
+          <a class="btn" href="chapters/chapter2.html">Read Chapter 2</a>
+        </div>
+        <div class="card lock">
+          <h3>Chapter 3 — Megatron Appears</h3>
+          <p class="small">Villain reveal (locked placeholder).</p>
+          <p class="meta">Status: <strong>Locked</strong></p>
+          <a class="btn" href="chapters/chapter3.html">Preview</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      BloxyVerse • Generated package • GitHub Pages ready — expand /chapters/*.html to add more.
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
